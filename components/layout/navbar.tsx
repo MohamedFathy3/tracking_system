@@ -11,6 +11,7 @@ interface NavbarProps {
   userName: string;
   role: string;
   avatarUrl?: string;
+  title:string;
   titleOverride?: string;
 }
 
